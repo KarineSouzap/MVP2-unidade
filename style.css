@@ -1,0 +1,133 @@
+
+/* Configurações gerais */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #faf6f1;
+    color: #4b3629;
+}
+
+/* Cabeçalho */
+
+header {
+    background-color: #e8d5c4;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    font-size: 30px;
+}
+
+header p {
+    margin: 8px;
+}
+
+/* Menu */
+
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    color: #4b3629;
+    text-decoration: none;
+    margin: 10px;
+}
+
+/* Seções */
+
+section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+section h2 {
+    margin-bottom: 20px;
+}
+
+/* Início */
+
+.inicio {
+    background-color: #f0e2d5;
+    padding: 100px 20px;
+}
+
+.inicio h2 {
+    font-size: 32px;
+}
+
+.inicio p {
+    margin-bottom: 25px;
+}
+
+/* Botões */
+
+.botao {
+    display: inline-block;
+    background-color: #8b6249;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+/* Serviços */
+
+.servicos {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: white;
+    padding: 25px;
+    width: 250px;
+    border-radius: 8px;
+}
+
+.card p {
+    margin-top: 12px;
+}
+
+/* Sobre */
+
+#sobre {
+    background-color: #f0e2d5;
+}
+
+/* Rodapé */
+
+footer {
+    background-color: #8b6249;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Celulares */
+
+@media (max-width: 600px) {
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    .inicio h2 {
+        font-size: 25px;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 350px;
+    }
+}
